@@ -1,0 +1,345 @@
+<style>
+
+/* ==========================================
+   MENÚ
+========================================== */
+
+.menu button{
+
+    width:100%;
+
+    padding:18px 20px;
+
+    margin-bottom:14px;
+
+    background:#fbf8f2;
+
+    border:1px solid #cfc5b6;
+
+    border-radius:6px;
+
+    text-align:left;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.20s;
+
+}
+
+.menu button:hover{
+
+    background:#ffffff;
+
+    transform:translateX(6px);
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+}
+
+/* ==========================================
+   BIENVENIDA
+========================================== */
+
+.bienvenida{
+
+    margin-bottom:45px;
+
+    padding-bottom:22px;
+
+    border-bottom:1px solid #d6cebf;
+
+}
+
+.bienvenida h2{
+
+    font-family:Georgia,serif;
+
+    font-size:42px;
+
+    font-weight:normal;
+
+    color:#2f2b27;
+
+}
+
+/* ==========================================
+   TARJETAS
+========================================== */
+
+.accesos{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:28px;
+
+}
+
+.acceso{
+
+    background:#fcfaf6;
+
+    border:1px solid #cfc5b6;
+
+    border-radius:8px;
+
+    padding:30px;
+
+    text-align:left;
+
+    cursor:pointer;
+
+    transition:.20s;
+
+}
+
+.acceso:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 26px rgba(0,0,0,.08);
+
+    background:white;
+
+}
+
+.acceso h3{
+
+    font-family:Georgia,serif;
+
+    font-size:26px;
+
+    font-weight:normal;
+
+    margin-bottom:15px;
+
+    color:#2f2b27;
+
+}
+
+.acceso p{
+
+    color:#655f58;
+
+    line-height:1.7;
+
+}
+
+/* ==========================================
+   PANELES
+========================================== */
+
+.resumen{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin-top:40px;
+
+}
+
+.panelResumen{
+
+    background:#fcfaf6;
+
+    border:1px solid #cfc5b6;
+
+    border-radius:8px;
+
+    padding:24px;
+
+}
+
+.panelResumen h4{
+
+    font-family:Georgia,serif;
+
+    font-size:22px;
+
+    font-weight:normal;
+
+    margin-bottom:14px;
+
+}
+
+/* ==========================================
+   FICHA
+========================================== */
+
+.fichaRegistro{
+
+    background:#fcfaf6;
+
+    border:1px solid #cfc5b6;
+
+    border-radius:8px;
+
+    padding:40px;
+
+}
+
+.dosColumnas{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:45px;
+
+}
+
+.grupo{
+
+    margin-bottom:24px;
+
+}
+
+.grupo label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    color:#6b645c;
+
+}
+
+.grupo input,
+
+.grupo select,
+
+.grupo textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #cfc5b6;
+
+    border-radius:5px;
+
+    background:white;
+
+    font-size:15px;
+
+    font-family:inherit;
+
+}
+
+.grupo input:focus,
+
+.grupo select:focus,
+
+.grupo textarea:focus{
+
+    outline:none;
+
+    border-color:#8d8478;
+
+    box-shadow:0 0 0 3px rgba(141,132,120,.12);
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+.accionesFicha{
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+}
+
+/* ==========================================
+   BOTÓN PRINCIPAL
+========================================== */
+
+.boton-principal{
+
+    background:#3f3a35;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    padding:14px 34px;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.20s;
+
+}
+
+.boton-principal:hover{
+
+    background:#2e2a26;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:1000px){
+
+    .cuerpo{
+
+        flex-direction:column;
+
+    }
+
+    .menu{
+
+        width:100%;
+
+        border-right:none;
+
+        border-bottom:1px solid #cfc5b6;
+
+    }
+
+    .dosColumnas{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .resumen{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .accesos{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+</style>

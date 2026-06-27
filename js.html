@@ -1,0 +1,143 @@
+```html
+<script>
+
+/* ============================================================
+   NAVEGACIÓN
+============================================================ */
+
+function ocultarTodasLasPantallas(){
+
+    document.querySelectorAll(".pantalla").forEach(function(p){
+
+        p.style.display="none";
+
+    });
+
+}
+
+function mostrarPantalla(id){
+
+    ocultarTodasLasPantallas();
+
+    document.getElementById(id).style.display="block";
+
+}
+
+/* ============================================================
+   FECHA
+============================================================ */
+
+function actualizarFecha(){
+
+    const hoy=new Date();
+
+    const fecha=hoy.toLocaleDateString("es-AR");
+
+    const f1=document.getElementById("fechaActual");
+
+    if(f1){
+
+        f1.textContent=fecha;
+
+    }
+
+    const f2=document.getElementById("fechaUnidad");
+
+    if(f2){
+
+        f2.value=fecha;
+
+    }
+
+}
+
+/* ============================================================
+   CÓDIGO
+============================================================ */
+
+function cargarCodigoUnidad(){
+
+    const campo=document.getElementById("codigoUnidad");
+
+    if(!campo) return;
+
+    google.script.run
+
+        .withSuccessHandler(function(codigo){
+
+            campo.textContent=codigo;
+
+        })
+
+        .withFailureHandler(function(error){
+
+            alert(error.message);
+
+        })
+
+        .generarCodigoUnidad();
+
+}
+
+/* ============================================================
+   REGISTRAR
+============================================================ */
+
+function registrarUnidad(){
+
+    const datos={
+
+        tipo:document.getElementById("tipoUnidad").value,
+
+        titulo:document.getElementById("tituloUnidad").value,
+
+        contenido:document.getElementById("contenidoUnidad").value,
+
+        observaciones:document.getElementById("observacionesUnidad").value,
+
+        ubicacion:document.getElementById("ubicacionUnidad").value,
+
+        archivista:document.getElementById("archivistaUnidad").value,
+
+        fecha:document.getElementById("fechaUnidad").value,
+
+        estado:document.getElementById("estadoUnidad").value
+
+    };
+
+    google.script.run
+
+        .withSuccessHandler(function(codigo){
+
+            alert("Unidad registrada correctamente.\n\nCódigo: "+codigo);
+
+            location.reload();
+
+        })
+
+        .withFailureHandler(function(error){
+
+            alert("ERROR:\n\n"+error.message);
+
+        })
+
+        .guardarUnidad(datos);
+
+}
+
+/* ============================================================
+   INICIO
+============================================================ */
+
+window.onload=function(){
+
+    actualizarFecha();
+
+    mostrarPantalla("pantallaInicio");
+
+    cargarCodigoUnidad();
+
+};
+
+</script>
+```

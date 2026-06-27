@@ -1,0 +1,217 @@
+<div id="pantallaPrincipal" class="pantalla oculto">
+
+<header class="cabecera">
+
+    <div class="marca">
+
+        <div class="logo">
+
+            <img
+            src="https://drive.google.com/uc?export=view&id=1iY0ITp4pNvPP917-TdMKcHGNjsTE-1Gs"
+            alt="Archivo PAZ">
+
+        </div>
+
+        <div class="titulos">
+
+            <p>Sistema Integral de Gestión del Archivo</p>
+
+        </div>
+
+    </div>
+
+    <div class="datosSistema">
+
+        <div>
+
+            <span class="etiqueta">Archivista</span>
+
+            <strong>Administrador</strong>
+
+        </div>
+
+        <div>
+
+            <span class="etiqueta">Fecha</span>
+
+            <strong id="fechaActual"></strong>
+
+        </div>
+
+    </div>
+
+</header>
+
+<div class="cuerpo">
+
+    <aside class="menu">
+
+        <button onclick="mostrarPantalla('pantallaUnidad')">
+
+            📦 Nueva Unidad
+
+        </button>
+
+        <button onclick="mostrarPantalla('pantallaBuscar')">
+
+            🔎 Consultar Archivo
+
+        </button>
+
+        <button>
+
+            ✎ Registrar Cambios
+
+        </button>
+
+        <button onclick="mostrarPantalla('pantallaInventario')">
+
+            ☷ Inventario
+
+        </button>
+
+        <button>
+
+            📷 Fotografías
+
+        </button>
+
+        <button onclick="mostrarPantalla('pantallaAdmin')">
+
+            ⚙ Administración
+
+        </button>
+
+    </aside>
+
+    <section class="escritorio">
+
+        <div class="bienvenida">
+
+            <h2>
+
+                Bienvenido al Archivo PAZ
+
+            </h2>
+
+        </div>
+
+        <div class="accesos">
+
+            <button class="acceso"
+                onclick="mostrarPantalla('pantallaUnidad')">
+
+                <h3>📦 Nueva Unidad</h3>
+
+                <p>
+
+                    Registrar una nueva unidad de conservación.
+
+                </p>
+
+            </button>
+
+            <button class="acceso"
+                onclick="mostrarPantalla('pantallaBuscar')">
+
+                <h3>🔎 Consultar Archivo</h3>
+
+                <p>
+
+                    Buscar cualquier documento registrado.
+
+                </p>
+
+            </button>
+
+            <button class="acceso">
+
+                <h3>✎ Registrar Cambios</h3>
+
+                <p>
+
+                    Registrar movimientos y actualizaciones.
+
+                </p>
+
+            </button>
+
+            <button class="acceso"
+                onclick="mostrarPantalla('pantallaInventario')">
+
+                <h3>☷ Inventario</h3>
+
+                <p>
+
+                    Estado general del archivo.
+
+                </p>
+
+            </button>
+
+            <button class="acceso">
+
+                <h3>📷 Fotografías</h3>
+
+                <p>
+
+                    Administración de imágenes.
+
+                </p>
+
+            </button>
+
+            <button class="acceso"
+                onclick="mostrarPantalla('pantallaAdmin')">
+
+                <h3>⚙ Administración</h3>
+
+                <p>
+
+                    Configuración del sistema.
+
+                </p>
+
+            </button>
+
+        </div>
+
+        <div class="resumen">
+
+            <div class="panelResumen">
+
+                <h4>Últimas incorporaciones</h4>
+
+                <p>Sin registros.</p>
+
+            </div>
+
+            <div class="panelResumen">
+
+                <h4>Actividad reciente</h4>
+
+                <p>Sin movimientos.</p>
+
+            </div>
+
+            <div class="panelResumen">
+
+                <h4>Estado del Archivo</h4>
+
+                <p>Archivo PAZ operativo.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<footer class="pie">
+
+    Registrar el presente del archivo para preservar su historia.
+
+</footer>
+
+</div>
